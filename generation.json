@@ -1,0 +1,31 @@
+{
+  "product": "Vuelta Pan",
+  "initial_author": "GPT-6.2 Sol mediante un subagente de Codex",
+  "review": "Codex",
+  "files": [
+    {
+      "file": "domain.js",
+      "model": "gpt-6.2-sol",
+      "engine": "Codex subagent",
+      "at": "2026-12-31T09:08:40.972962+00:00",
+      "first_source_sha256": "de9f1c102096a9f061d4d7b893803ca6f047eb4c26d5ef70cb48e0f4247f27ac",
+      "integrated_sha256": "5099f413f3b93a3ebb96901891342daadd121272495988cf132fe8aa3d418ff8"
+    },
+    {
+      "file": "Product.js",
+      "model": "gpt-6.2-sol",
+      "engine": "Codex subagent",
+      "at": "2026-12-31T09:09:16.936880+00:00",
+      "first_source_sha256": "0697d5f211fe3c879df37810a9350527cda7c6449737acbd8a3d17f405abbbd8",
+      "integrated_sha256": "7f52ce9047ee7fcd04b9a4e219d8861e72f41b65e12ff726d71a1ce0d3595fc8"
+    },
+    {
+      "file": "tests/domain.test.js",
+      "model": "gpt-6.2-sol",
+      "engine": "Codex subagent",
+      "at": "2026-12-31T09:08:40.974725+00:00",
+      "first_source_sha256": "2ca864dc508d8b408ad7a2dcac76f1496ab60a80d12c89a6bfb282137288836c",
+      "integrated_sha256": "e434f1e511e69723e077e0089cb70b18a2eeff0a12d1b57e9efde17602ac0d1a"
+    }
+  ]
+}

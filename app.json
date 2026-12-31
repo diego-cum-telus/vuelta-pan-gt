@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "slug": "vuelta-pan-gt",
+    "name": "Vuelta Pan",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.diegocumtelus.vueltapangt"
+    },
+    "android": {
+      "package": "com.diegocumtelus.vueltapangt",
+      "edgeToEdgeEnabled": true
+    }
+  }
+}
